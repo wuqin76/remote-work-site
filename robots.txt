@@ -1,0 +1,23 @@
+# Robots.txt - Control search engine crawlers
+User-agent: *
+Allow: /index.html
+Allow: /styles.css
+Allow: /main.js
+Disallow: /admin.html
+Disallow: /admin
+Disallow: /*.json
+Disallow: /api/
+
+# Prevent archiving
+User-agent: ia_archiver
+Disallow: /
+
+# Block aggressive crawlers
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
